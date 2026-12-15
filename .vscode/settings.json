@@ -1,0 +1,5 @@
+{
+    // The ESP32 is a 32-bit non-Apple target. Without this, IntelliSense can assume macOS
+    // and fail on <mach-o/getsect.h>. Kept here because PlatformIO overwrites c_cpp_properties.json.
+    "C_Cpp.default.intelliSenseMode": "linux-gcc-x86"
+}
